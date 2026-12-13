@@ -2,7 +2,7 @@
 
 A custom-designed, responsive portfolio for a Mathematics undergraduate interested in data analytics, AI, automation, and software development.
 
-**Headline:** Data Analyst | Mathematics Student  
+**Headline:** Mathematics undergraduate exploring applied mathematics, academic research, data analysis, AI, and software development  
 **Location:** Multan, Pakistan  
 **Education:** BS Mathematics, Bahauddin Zakariya University — 3rd Semester
 
@@ -14,6 +14,8 @@ A custom-designed, responsive portfolio for a Mathematics undergraduate interest
 - Lightweight vanilla HTML, CSS, and JavaScript. No build step, API key, or paid service required.
 - SEO description, Open Graph metadata, theme color, and SVG favicon.
 - Featured ContractGuardian project with its live application link, technical overview, and informational use disclaimer.
+- Academic project entry for an original, AI-assisted colorectal cancer risk teaching model using WHO and NCI SEER reference material; clearly labelled as non-clinical and group work led by the user.
+- Aspire Institute 2026 Aspire Leaders Program certificate entry (40 hours of coursework).
 - Collaborative ZGDC CASPAM Chapter website project, with the user's verified contribution to the React registration form component and app routing.
 - Contact links for email, GitHub, and LinkedIn.
 
@@ -78,6 +80,8 @@ Do not run `git init` again inside an existing clone.
 
 - Edit biography, education, roles, contact details, and project descriptions in `index.html`.
 - Add future work by extending the project card pattern.
+- Keep academic teaching models clearly distinguished from implemented software and validated clinical tools.
+- Add the Aspire Leaders Program certificate PDF to the repository and link it from the credentials section when the public file is ready.
 - Keep collaborative projects clearly labelled and describe only your own verified contributions.
 - Add a CV link only when a final public CV file is available.
 - Never commit API keys, passwords, or other secrets to this static site repository.
